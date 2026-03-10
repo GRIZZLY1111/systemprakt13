@@ -1,0 +1,11 @@
+﻿  Events.cpp
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(31,19): warning C4305: инициализация: усечение из "__int64" в "long"
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(31,19): warning C4309: инициализация: усечение константного значения
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(101,20): warning C4244: -=: преобразование "double" в "long", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(102,30): warning C4244: +=: преобразование "double" в "long", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(163,22): warning C4244: -=: преобразование "double" в "long", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(191,17): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(213,21): warning C4244: -=: преобразование "double" в "long", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(378,25): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\Events\Events.cpp(400,55): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  Events.vcxproj -> C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract13\Events\x64\Debug\Events.exe
